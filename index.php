@@ -264,7 +264,7 @@ body::before{
 
     <div class="logo">
 
-        <h1>🎮 IndieForge</h1>
+        <h1> IndieForge</h1>
         <p>Collaborative Game Development Workspace</p>
 
     </div>
@@ -736,7 +736,7 @@ button{
 
         <div class="logo">
 
-            <h2>🎮 IndieForge</h2>
+            <h2>IndieForge</h2>
             <p>Workspace Hub</p>
 
         </div>
@@ -843,7 +843,7 @@ button{
 
     <div class="card">
 
-        <h3>🧩 Pipeline de Produção</h3>
+        <h3> Pipeline de Produção</h3>
 
         <?php while($row = $tarefas->fetch_assoc()) { ?>
 
